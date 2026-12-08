@@ -1,0 +1,23 @@
+[project]
+name = "crewai-hiring-test"
+version = "0.1.0"
+description = "CrewAI agents that tailor a CV, write a cover letter and prepare interview answers for a specific job."
+readme = "README.md"
+authors = [
+    { name = "churchilleduce", email = "churchilleduce@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "crewai>=1.15.44",
+    "dotenv>=0.9.9",
+    "gradio>=6.32.0",
+    "ipykernel>=7.4.0",
+    "pypdf>=7.1.1",
+]
+
+[project.scripts]
+crewai-hiring-test = "crewai_hiring_test:main"
+
+[build-system]
+requires = ["uv_build>=0.13.0,<0.14.0"]
+build-backend = "uv_build"
