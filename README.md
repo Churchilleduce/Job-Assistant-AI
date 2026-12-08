@@ -1,4 +1,4 @@
-# CV & Job Application Assistant
+# Job Assistant AI
 
 An AI-powered tool that tailors your CV to a specific job. Upload your CV, paste the job posting, and a team of AI agents will produce a job analysis, a tailored CV, a cover letter, and interview prep, all in one click.
 
@@ -41,7 +41,6 @@ CV + Job Posting
 ---
 
 ## Requirements
-
 - Python 3.13 or higher
 - [uv](https://docs.astral.sh/uv/) for managing the environment
 - An [OpenRouter](https://openrouter.ai/) API key
@@ -53,17 +52,15 @@ CV + Job Posting
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/Churchilleduce/Job-Assistant-AI.git
-   cd Job-Assistant-AI
+   git clone https://github.com/<your-username>/<your-repo-name>.git
+   cd <your-repo-name>
    ```
 
 2. **Install the dependencies**
 
    ```bash
-   uv sync
+   uv add crewai gradio pypdf dotenv ipykernel
    ```
-
-   This installs everything listed in `pyproject.toml`. The main packages are:
 
    | Package | Why it's needed |
    |---|---|
@@ -78,7 +75,7 @@ CV + Job Posting
    Create a file named `.env` in the project root:
 
    ```env
-   API_KEY=your_openrouter_api_key_here
+   API_TOKEN=your_openrouter_api_key_here
    ```
 
    > Never commit your `.env` file. It is already listed in `.gitignore` below.
@@ -132,11 +129,10 @@ Swap `model` for any model available on OpenRouter. A lower `temperature` gives 
 
 ```
 .
-├── crewai_hiringApp_Test.ipynb   # Main app (agents, tasks and Gradio UI)
+├── your_notebook.ipynb   # Main app (agents, tasks and Gradio UI)
 ├── output/               # Generated files (created automatically)
 ├── .env                  # Your API key (not committed)
 ├── .gitignore
-├── LICENSE
 ├── pyproject.toml
 └── README.md
 ```
@@ -159,7 +155,7 @@ __pycache__/
 
 | Problem | Fix |
 |---|---|
-| `API_KEY not found` | Check that `.env` exists in the project root and the variable is named `API_KEY` |
+| `API_TOKEN not found` | Check that `.env` exists in the project root and the variable is named `API_TOKEN` |
 | `IndentationError` | Mixed tabs and spaces. Convert indentation to 4 spaces in your editor |
 | `ModuleNotFoundError: dotenv` | Run `uv add python-dotenv` |
 | App won't relaunch on the same port | Re-run the cell. `demo.close()` frees the old app first |
@@ -184,7 +180,7 @@ Your CV and the job posting are sent to the model provider through OpenRouter to
 
 ## License
 
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License. Add a `LICENSE` file to your repo to match.
 
 ---
 
@@ -192,7 +188,8 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 
 **Churchill Educe**
 Abuja, Nigeria
-GitHub: [@Churchilleduce](https://github.com/Churchilleduce)
+GitHub: [@your-username](https://github.com/Churchilleduce)
+LinkedIn: [linkedin.com/in/your-profile](https://www.linkedin.com/in/churchill-educe-888536174/)
 
 ---
 
